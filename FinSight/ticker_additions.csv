@@ -1063,3 +1063,8 @@ date,ticker,market,name,usd_cap_bn,turnover_usd_m,source
 2026-11-16,ALSN,US,"Allison Transmission Holdings, ",10.41,99.5,yahoo-screener
 2026-11-16,SOLS,US,Solstice Advanced Materials Inc,10.39,169.7,yahoo-screener
 2026-11-16,3231.T,JP,NOMURA REAL ESTATE HOLDINGS INC,5.0,26.6,yahoo-screener
+2026-11-23,ANT,US,"Anthropic, PBC",1188.43,55874.3,yahoo-screener
+2026-11-23,HZN,US,BRIGHT HORIZON ENERGY CORPORATI,10.74,112.9,yahoo-screener
+2026-11-23,1440.HK,HK,STAR SHINE HLDG,10.48,17.3,yahoo-screener
+2026-11-23,001872.SZ,CN,CM PORT GROUP,10.15,14.7,yahoo-screener
+2026-11-23,ACM,US,AECOM,10.13,135.3,yahoo-screener
