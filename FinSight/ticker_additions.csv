@@ -1068,3 +1068,14 @@ date,ticker,market,name,usd_cap_bn,turnover_usd_m,source
 2026-11-23,1440.HK,HK,STAR SHINE HLDG,10.48,17.3,yahoo-screener
 2026-11-23,001872.SZ,CN,CM PORT GROUP,10.15,14.7,yahoo-screener
 2026-11-23,ACM,US,AECOM,10.13,135.3,yahoo-screener
+2026-11-30,NTSK,US,"Netskope, Inc.",11.64,194.8,yahoo-screener
+2026-11-30,688729.SS,CN,BEIJING E-TOWN SEMICONDUCTOR TE,10.78,128.0,yahoo-screener
+2026-11-30,688249.SS,CN,NEXCHIP SEMICONDUCTOR CORPORATI,10.58,99.6,yahoo-screener
+2026-11-30,TGTX,US,"TG Therapeutics, Inc.",10.5,132.8,yahoo-screener
+2026-11-30,KRYS,US,"Krystal Biotech, Inc.",10.33,100.1,yahoo-screener
+2026-11-30,PRAX,US,"Praxis Precision Medicines, Inc",10.05,177.6,yahoo-screener
+2026-11-30,6845.T,JP,AZBIL CORP,5.03,15.7,yahoo-screener
+2026-11-30,URBANCO.NS,IN,URBAN COMPANY LIMITED,3.34,16.3,yahoo-screener
+2026-11-30,MSUMI.NS,IN,MOTHERSON SUMI WRNG IND L,3.03,6.0,yahoo-screener
+2026-11-30,FORCEMOT.NS,IN,FORCE MOTORS LIMITED,3.02,17.1,yahoo-screener
+2026-11-30,MILKYMIST.NS,IN,MILKY MIST DAIRY FOOD L,3.01,21.6,yahoo-screener
