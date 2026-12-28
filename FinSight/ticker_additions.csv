@@ -1106,3 +1106,8 @@ date,ticker,market,name,usd_cap_bn,turnover_usd_m,source
 2026-12-21,LFUS,US,"Littelfuse, Inc.",10.07,92.5,yahoo-screener
 2026-12-21,OC,US,Owens Corning Inc,10.02,160.4,yahoo-screener
 2026-12-21,6806.T,JP,HIROSE ELECTRIC CO,5.04,23.9,yahoo-screener
+2026-12-28,MAAS,US,Maase Inc.,10.74,2.4,yahoo-screener
+2026-12-28,688187.SS,CN,ZHUZHOU CRRC TIMES ELECTRIC CO ,10.6,39.4,yahoo-screener
+2026-12-28,0004.HK,HK,WHARF HOLDINGS,10.02,6.6,yahoo-screener
+2026-12-28,PRISMOYO.NS,IN,ORAVEL STAYS LIMITED,3.18,113.7,yahoo-screener
+2026-12-28,CARLINDIA.NS,IN,CARLSBERG INDIA LIMITED,3.11,394.7,yahoo-screener
